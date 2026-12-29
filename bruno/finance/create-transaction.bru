@@ -1,0 +1,25 @@
+meta {
+  name: Create Transaction
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/finance
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "type": "keluar",
+    "title": "Kopi & makan siang",
+    "amount": 35000,
+    "category": "Konsumsi",
+    "date": "2026-12-29"
+  }
+}

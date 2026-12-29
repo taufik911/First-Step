@@ -1,0 +1,22 @@
+meta {
+  name: Toggle Habit Today
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/habits/h1/check
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "date": "2026-12-29",
+    "completed": true
+  }
+}

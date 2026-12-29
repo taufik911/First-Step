@@ -1,0 +1,23 @@
+meta {
+  name: AI Copilot Chat
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/ai/agent
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "message": "Langkah-langkah membuat website portofolio",
+    "mode": "Project Builder",
+    "include_context": true
+  }
+}

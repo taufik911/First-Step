@@ -1,0 +1,25 @@
+meta {
+  name: Create Project
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/projects
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name": "Website Portofolio Pribadi",
+    "goal_id": "g1",
+    "status": "Berjalan",
+    "deadline": "2027-01-31",
+    "description": "Portofolio React + Tailwind untuk showcase project terbaik."
+  }
+}
