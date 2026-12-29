@@ -212,4 +212,4 @@ Kontribusi dan saran fitur selalu terbuka. Silakan *fork* repository ini, buat b
 
 ## Lisensi
 
-Proyek ini menggunakan lisensi [MIT](LICENSE) — © 2026 [NAMA_PEMILIK].
+Proyek ini menggunakan lisensi [MIT](LICENSE) — © 2026 Taufik Hidayat.
